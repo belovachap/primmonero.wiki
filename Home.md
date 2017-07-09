@@ -1,1 +1,1 @@
-Welcome to the primmonero wiki!
+Bonvenon al la primmoneran vikion!
